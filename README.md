@@ -47,6 +47,6 @@ The code does not modify native shield shaders or use region/character-specific 
 
 ## Source and licensing
 
-The three runtime files are the unmodified bytes of the tested O2-A4 patch, not a new rendering implementation. See [CHANGELOG.md](CHANGELOG.md), [NOTICE.md](NOTICE.md), [LICENSE](LICENSE), and [SHA256SUMS.txt](SHA256SUMS.txt).
+The three runtime files are the tested O2-A4 patch with comments removed only. All non-comment lines, including their order and line endings, are unchanged. This packaging revision has not been separately game-tested. See [CHANGELOG.md](CHANGELOG.md), [NOTICE.md](NOTICE.md), [LICENSE](LICENSE), and [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Based on [TexFx by SinsOfSeven](https://github.com/SinsOfSeven/TexFx). The original `DebugShaderOutput.hlsl` credits Unicornshell and SinsOfSeven. Modified files are distributed under the upstream [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. This project is independent and is not endorsed by the original authors or the game developer. No third-party character models, textures or game captures are redistributed.

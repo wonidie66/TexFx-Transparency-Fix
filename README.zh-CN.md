@@ -33,6 +33,8 @@
 
 遇到异常请提供游戏版本、TexFx 版本、显卡、分辨率、渲染精度、复现地点、现象与截图；上传日志前请检查私人路径等信息。
 
+本次公开包仅删除三个运行文件的注释，所有非注释行及其顺序、换行符均保持不变；未针对去注释包单独进行游戏实测。
+
 ## 开源许可与致谢
 
 基于 [SinsOfSeven 的 TexFx](https://github.com/SinsOfSeven/TexFx) 修改，原 HLSL 署名 Unicornshell、SinsOfSeven，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可。项目非官方，与原作者和游戏开发商无授权背书关系。参见 [NOTICE.md](NOTICE.md)、[CHANGELOG.md](CHANGELOG.md)、[LICENSE](LICENSE) 和 [SHA256SUMS.txt](SHA256SUMS.txt)。
